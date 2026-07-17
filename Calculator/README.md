@@ -27,5 +27,3 @@ Requirements:
    ```bash
    python calculator.py
    ```
-
----

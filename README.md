@@ -1,52 +1,88 @@
 # 🐍 Python Mini Projects
-### *A Journey through 100 Days of Code*
 
-Welcome! This repository is a curated collection of **15 Python projects** that mark the beginning of my Python journey. It tracks my progress from mastering basic syntax to handling complex logic, file systems, and data manipulation.
+A collection of Python projects built to practice programming fundamentals, problem solving, and software development concepts.
 
-## 📌 Project Overview
-Here is a quick look at what each project does:
+This repository contains small-scale games, utilities, automation tools, and applications developed while improving Python skills.
+
+---
+
+## ✨ Overview
+
+This repository includes 15 Python projects covering different areas such as:
+
+- Game development and logic building
+- Command-line applications
+- Automation scripts
+- Object-oriented programming concepts
+- Data handling and file operations
+
+Each project focuses on applying Python concepts through practical implementations.
+
+---
+
+## 📂 Included Projects
 
 ### 🎮 Games & Logic
-* **Blackjack:** A text-based version of the classic casino card game where you play against the dealer.
-* **Higher Lower:** A pop-culture game where you guess which celebrity or brand has more search volume/followers.
-* **Hangman:** Classic word-guessing game with visual ASCII art updates for every wrong guess.
-* **Rock Paper Scissors:** A quick mini-game where you play the timeless hand game against the computer.
-* **Number Guessing Game:** Try to guess the computer's secret number within a limited number of attempts depending on the difficulty level.
-* **Silent Bidder:** A blind auction program where users enter their bids secretly, and the program reveals the highest bidder at the end.
+
+| Project | Description |
+|----------|-------------|
+| 🃏 Blackjack | A text-based Blackjack game where the player competes against the dealer. |
+| 🎯 Higher Lower | A guessing game where players compare popularity statistics. |
+| 🎭 Hangman | A classic word guessing game with ASCII-based progress tracking. |
+| ✊ Rock Paper Scissors | A simple game against the computer. |
+| 🔢 Number Guessing Game | Guess the randomly generated number with difficulty-based attempts. |
+| 🤫 Silent Bidder | A blind auction program that determines the highest bidder. |
 
 ### 🛠️ Utilities & Tools
-* **Password Generator:** A tool that creates highly secure, randomized passwords containing letters, numbers, and symbols.
-* **Tip Calculator:** Calculates the exact amount each person needs to pay when splitting a restaurant bill, including the tip.
-* **Calculator:** A digital calculator capable of chaining basic mathematical operations.
-* **Mail Merge:** Automates the process of generating personalized letters by merging a template text file with a list of names.
-* **NATO Alphabet:** Takes any word you type and translates it into the official NATO phonetic alphabet code words.
-* **ShiftMe:** Encrypts and decrypts secret messages by shifting letters down the alphabet using the classic Caesar Cipher technique.
 
-### 🧠 Quiz & Data Handling
-* **Quiz Generator:** A customizable trivia game that asks true/false questions, tracks your score, and tells you how well you did at the end.
-* **US States Game:** An interactive educational map game where you try to type and guess the names of all 50 US states correctly.
-* **Coffee Machine:** Simulates a digital coffee vending machine that processes coins, checks ingredient resources, and serves your virtual drink.
+| Project | Description |
+|----------|-------------|
+| 🔐 Password Generator | Generates secure random passwords. |
+| 💰 Tip Calculator | Calculates bill splitting with tip percentages. |
+| 🧮 Calculator | Command-line calculator supporting basic operations. |
+| ✉️ Mail Merge | Automates personalized letter generation using templates. |
+| 🔤 NATO Alphabet | Converts text into NATO phonetic alphabet format. |
+| 🔐 ShiftMe | Encrypts and decrypts messages using Caesar Cipher logic. |
+
+### 🧠 Quiz & Applications
+
+| Project | Description |
+|----------|-------------|
+| ❓ Quiz Generator | A true/false quiz application with score tracking. |
+| 🗺️ US States Game | An educational guessing game using a map interface. |
+| ☕ Coffee Machine | A coffee machine simulator demonstrating OOP concepts. |
+
+---
+
+## 🛠️ Technologies
+
+- **Python 3.x**
+- **Object-Oriented Programming (OOP)**
+- **File Handling**
+- **Data Structures**
+- **External Libraries (Turtle, Pandas)**
+
+---
 
 ## 🚀 Getting Started
 
-### Prerequisites
-To run these projects, you will need **Python 3.x** installed on your system. 
+Requirements:
 
-### How to Run
-Since this repository is a collection of multiple mini-projects, **each project folder contains its own dedicated `README.md` file.** To try out any of the games or tools:
+- Python 3.x
 
-1. Clone this repository to your local machine:
-   ```bash
-   git clone https://github.com/ItsLxst/Python_Mini_Projects.git
-   ```
-2. Navigate into the specific project folder you want to explore.
-3. Follow the quick instructions provided inside that project's individual README!
+Clone the repository:
 
-## 🛠️ Skills Developed
-* **Data Structures:** Advanced use of Lists, Dictionaries, and Tuples.
-* **File I/O:** Reading and writing `.csv` and `.txt` files to persist data.
-* **Libraries:** Experience with `Pandas` for data handling and `Turtle` for graphics.
-* **Problem Solving:** Breaking down complex challenges into manageable functions.
+```bash
+git clone https://github.com/ItsLxst/Python_Mini_Projects.git
+```
+
+Navigate into any project folder and follow the instructions provided in its README file.
 
 ---
-*Maintained as part of my continuous learning journey in Python.*
+
+## 📚 What I Learned
+
+- Strengthening Python fundamentals through practical projects.
+- Applying object-oriented programming principles.
+- Working with files, data structures, and external libraries.
+- Improving problem-solving skills by building different types of applications.
